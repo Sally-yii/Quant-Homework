@@ -1,0 +1,43 @@
+{
+  "provider": "Yahoo Finance chart API",
+  "start_inclusive": "2025-11-17",
+  "end_exclusive": "2026-11-17",
+  "retrieved_at_utc": "2026-11-17T13:46:44.631581+00:00",
+  "date_convention": "美国交易所本地交易日；仅使用完整日线",
+  "close_convention": "Close: Yahoo 未经股息复权的收盘价（已反映拆股）；Adj Close: Yahoo 股息及拆股复权价",
+  "files": {
+    "TSLA": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?period1=1763337600&period2=1794873600&interval=1d&events=div%2Csplits",
+      "currency": "USD",
+      "exchange_timezone": "America/New_York",
+      "first_date": "2025-11-17",
+      "last_date": "2026-11-16",
+      "rows": 251,
+      "excluded_rows": 0,
+      "csv_sha256": "b9e72b8dae6aec2c9422c77242e1fa27d97829701a627bd61d363edd54073cb7",
+      "raw_sha256": "cacbaa3404ab29ecf178afa18b932f3fccbb2e22114cadb80bf85ea66de0e04f"
+    },
+    "MSFT": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1763337600&period2=1794873600&interval=1d&events=div%2Csplits",
+      "currency": "USD",
+      "exchange_timezone": "America/New_York",
+      "first_date": "2025-11-17",
+      "last_date": "2026-11-16",
+      "rows": 251,
+      "excluded_rows": 0,
+      "csv_sha256": "d4576dd9c43937b4b4c8030a32add5f25a7543b1ef86065df582f67c93dd5e01",
+      "raw_sha256": "8a3fc926d4a12ae1cb4c4de6feac8f85b4ffc10cb6e9133abaf5aa4c7d9b7b76"
+    },
+    "NVDA": {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1763337600&period2=1794873600&interval=1d&events=div%2Csplits",
+      "currency": "USD",
+      "exchange_timezone": "America/New_York",
+      "first_date": "2025-11-17",
+      "last_date": "2026-11-16",
+      "rows": 251,
+      "excluded_rows": 0,
+      "csv_sha256": "9274b6eb4a62f21aa331b4fc1edd7e194140fc93f5d944c20845dcb84b229e83",
+      "raw_sha256": "b05f82c4637ecdd040805ecd6c4830b3f70fa630dcdec57b51a843fd6aacbdbf"
+    }
+  }
+}

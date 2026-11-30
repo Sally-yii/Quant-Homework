@@ -1,0 +1,4 @@
+# 保留数据快照原始字节，确保 Windows/Linux 上的 SHA-256 一致。
+*.csv -text whitespace=cr-at-eol
+data/raw/*.json -text
+*.png binary
